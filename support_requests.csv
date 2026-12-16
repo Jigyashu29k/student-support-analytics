@@ -1,0 +1,11 @@
+Campus,Category,StudentID,Priority,Status,ResponseMinutes
+North,IT,S01,High,Closed,20
+West,Enrolment,S02,Normal,Open,45
+South,Library,S03,High,Resolved,10
+North,IT,S01,High,Open,30
+West,IT,S02,Normal,Resolved,15
+North,Library,S01,Normal,Closed,25
+South,Enrolment,S04,High,Closed,60
+South,IT,S03,Normal,Open,40
+West,Library,S02,Normal,Open,5
+North,IT,S01,Normal,Closed,20

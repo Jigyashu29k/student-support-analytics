@@ -1,0 +1,27 @@
+Successfully loaded 10 support requests from support_requests.csv.
+
+=== Report 1: Total Response Minutes by Category ===
+╒════════════╤══════════════════════════╕
+│ Category   │   Total Response Minutes │
+╞════════════╪══════════════════════════╡
+│ IT         │                      125 │
+├────────────┼──────────────────────────┤
+│ Enrolment  │                      105 │
+├────────────┼──────────────────────────┤
+│ Library    │                       40 │
+╘════════════╧══════════════════════════╛
+
+=== Report 2: Unique Campuses ===
+Total Unique Campuses: 3
+ - North
+ - South
+ - West
+
+=== Report 3: Top 3 Students by Request Count ===
+Rank 1: Student ID 'S01' with 4 requests
+Rank 2: Student ID 'S02' with 3 requests
+Rank 3: Student ID 'S03' with 2 requests
+
+=== Report 4: High Priority Closure Rate ===
+Closure Rate: 75.0% (3 out of 4 high priority requests are closed/resolved)
+
